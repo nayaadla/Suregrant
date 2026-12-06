@@ -12,17 +12,17 @@ If you use the dataset, please cite:
 
 ## How the counts were built
 
-1. Offensive tweets were identified with region-specific and offensiveness-specific Arabic keyword lists.
-2. Each tweet was assigned to one of seven sub-regions, grouped by cultural and linguistic similarity:
-   Egypt and Sudan · Kuwait and Iraq · Palestine and Jordan · Qatar and Bahrain · Syria and Lebanon · Tunisia, Morocco, Algeria, and Libya · Yemen, UAE, Saudi Arabia, Oman
-3. Each tweet was given one of three offensiveness levels: Least, Moderately, or Most Offensive.
-4. Tweets were then counted for each sub-region × offensiveness level pair (1,218 offensive tweets in total).
+1. Emojis were removed from each tweet.
+2. Each tweet was checked against Arabic keyword lists for 7 sub-regions (city names, landmarks, cultural terms), 3 offensiveness levels (Least, Moderately, Most Offensive), and 3 hate speech types (social, political, religious).
+3. A match was counted when a tweet contained both a region keyword and an offensiveness (or type) keyword. Matching used substrings, and one tweet can be counted more than once, so these are counts of **keyword matches**, not tweets. The dataset's own hate/normal labels were not used.
 
-## Expected file
+See the main README for how these choices shape the results.
 
-The model reads `offensiveness_frequency_table.csv` from this folder, with 21 rows and these columns:
+## Files
 
-| Sub-Region | Offensiveness Level | Tweet Count |
-|---|---|---|
-| Egypt and Sudan | Least Offensive | … |
-| … | … | … |
+| File | What it is |
+|---|---|
+| `offensiveness_frequency_table.csv` | Matches for each of the 7 sub-regions × 3 offensiveness levels (21 rows). This is the input to the Bayesian model. |
+| `hate_speech_type_by_region.csv` | Matches for 3 regions (Gulf, Levant, North Africa) × 3 hate speech types. |
+
+The sub-region counts sum to 1,207 (the poster reports 1,218).

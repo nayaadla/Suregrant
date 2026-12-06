@@ -1,0 +1,10 @@
+Term,Beta,p,Significant
+"Intercept (Egypt and Sudan, Least Offensive)",3.43,<.001,Yes
+Kuwait and Iraq,1.26,0.014,Yes
+Qatar and Bahrain,-1.59,0.004,Yes
+Palestine and Jordan,0.59,0.217,No
+Syria and Lebanon,-0.03,0.951,No
+"Tunisia, Morocco, Algeria, and Libya",0.15,0.86,No
+"Yemen, UAE, Saudi Arabia, Oman",0.73,0.153,No
+Moderately Offensive,-0.98,0.073,Marginal
+Most Offensive,-1.34,0.015,Yes
