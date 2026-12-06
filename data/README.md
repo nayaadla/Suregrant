@@ -2,7 +2,13 @@
 
 ## Source
 
-Tweets come from the **arHateDetector** dataset (Arabic tweets labeled for hate speech, collected 2019–2023), shared by the University of Sharjah (Dr. Zaher Al Aghbari, Department of Computer Science). The raw tweets are not included in this repository; contact the dataset authors for access.
+Tweets come from the **arHateDetector** dataset (Arabic tweets labeled for hate speech, collected 2019–2023), shared by Dr. Zaher Al Aghbari's group at the University of Sharjah.
+
+**Download it from the authors' repository: https://github.com/ramzi-kh/arHateDetector** (see its `Datasets/` folder). The tweets themselves are not copied here. To run step 1, save the dataset as `data/raw/arHateDataset.csv`.
+
+If you use the dataset, please cite:
+
+> Khezzar, R., Moursi, A., & Al Aghbari, Z. (2023). arHateDetector: Detection of hate speech from standard and dialectal Arabic tweets. *Discover Internet of Things, 3*, 1. https://doi.org/10.1007/s43926-023-00030-9
 
 ## How the counts were built
 

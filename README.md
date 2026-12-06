@@ -17,7 +17,7 @@ This project looks at how offensive content on X (Twitter) differs across seven 
 
 ## Methods
 
-**Data.** arHateDetector (University of Sharjah), Arabic tweets from 2019–2023. Tweets were tagged with:
+**Data.** [arHateDetector](https://github.com/ramzi-kh/arHateDetector) (Khezzar, Moursi & Al Aghbari, 2023; University of Sharjah), Arabic tweets from 2019–2023. Tweets were tagged with:
 - **Sub-region** (7 groups based on cultural and linguistic similarity): Egypt & Sudan, Kuwait & Iraq, Palestine & Jordan, Qatar & Bahrain, Syria & Lebanon, Tunisia/Morocco/Algeria/Libya, and Yemen/UAE/Saudi Arabia/Oman
 - **Offensiveness level** (3): Least, Moderately, and Most Offensive
 - **Hate speech type** (for a subset of 401 tweets): social, political, religious
@@ -83,7 +83,8 @@ Full predictions are in [`results/predicted_tweet_counts_all_scenarios.csv`](res
 
 ```bash
 pip install -r requirements.txt
-# Step 1 needs the raw dataset at data/raw/arHateDataset.csv
+# Step 1: download the dataset from https://github.com/ramzi-kh/arHateDetector
+# and save it as data/raw/arHateDataset.csv
 python src/keyword_categorization_3d.py
 # Step 2 needs data/offensiveness_frequency_table.csv (see data/README.md)
 python src/bayesian_nb_model.py
@@ -95,6 +96,7 @@ Stetson Undergraduate Research Experience (SURE) · Department of Mathematics an
 
 ## References
 
+- Khezzar, R., Moursi, A., & Al Aghbari, Z. (2023). arHateDetector: Detection of hate speech from standard and dialectal Arabic tweets. *Discover Internet of Things, 3*, 1. https://doi.org/10.1007/s43926-023-00030-9
 - Abdelminaam, D. S., Neggaz, N., Gomaa, I. A., Ismail, F. H., & Elsawy, A. A. (2021). ArabicDialects: An efficient framework for Arabic dialects opinion mining on Twitter using optimized deep neural networks. *IEEE Access, 9*, 97079–97099.
 - Everson, M., Gundlach, E., & Miller, J. (2013). Social media and the introductory statistics course. *Computers in Human Behavior, 29*(5).
 - Mulki, H., Haddad, H., Bechikh Ali, C., & Alshabani, H. (2019). L-HSAB: A Levantine Twitter dataset for hate speech and abusive language. *Proceedings of the Third Workshop on Abusive Language Online.*
