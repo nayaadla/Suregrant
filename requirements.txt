@@ -1,0 +1,6 @@
+pymc>=5
+arviz
+numpy
+pandas
+matplotlib
+seaborn

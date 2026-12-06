@@ -5,8 +5,21 @@ import numpy as np
 import re
 from matplotlib import cm  # Colormap for better visuals
 
+"""
+Step 1: keyword-based categorization of Arabic tweets and 3D visualization.
+
+Tags each tweet in the arHateDetector dataset by region (North Africa, Levant, Gulf),
+offensiveness level, and hate speech type (social, religious, political), then
+plots the counts as a 3D bar chart.
+
+Usage (from the repository root):
+    python src/keyword_categorization_3d.py
+Expects the raw dataset at data/raw/arHateDataset.csv (not included; see data/README.md).
+"""
+from pathlib import Path
+
 # File paths
-arHateDataset_path = "/Users/nayaadla/Desktop/Suregrant FILES/arHateDataset.csv"
+arHateDataset_path = Path(__file__).resolve().parents[1] / "data" / "raw" / "arHateDataset.csv"
 
 # Load the file into a DataFrame
 arHateDataset_df = pd.read_csv(arHateDataset_path)

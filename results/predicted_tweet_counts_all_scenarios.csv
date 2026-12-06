@@ -1,0 +1,22 @@
+Sub-Region,Offensiveness Level,Predicted_Mean_Tweet_Count
+Egypt and Sudan,Least Offensive,37.302786
+Egypt and Sudan,Moderately Offensive,14.486679
+Egypt and Sudan,Most Offensive,10.500357
+Kuwait and Iraq,Least Offensive,179.364964
+Kuwait and Iraq,Moderately Offensive,69.493738
+Kuwait and Iraq,Most Offensive,50.286595
+Palestine and Jordan,Least Offensive,113.888
+Palestine and Jordan,Moderately Offensive,43.284631
+Palestine and Jordan,Most Offensive,31.977988
+Qatar and Bahrain,Least Offensive,10.229429
+Qatar and Bahrain,Moderately Offensive,4.019821
+Qatar and Bahrain,Most Offensive,2.904167
+Syria and Lebanon,Least Offensive,78.62581
+Syria and Lebanon,Moderately Offensive,30.402095
+Syria and Lebanon,Most Offensive,22.060714
+"Tunisia, Morocco, Algeria, and Libya",Least Offensive,202.32225
+"Tunisia, Morocco, Algeria, and Libya",Moderately Offensive,79.207869
+"Tunisia, Morocco, Algeria, and Libya",Most Offensive,57.32631
+"Yemen, UAE, Saudi Arabia, Oman",Least Offensive,181.191571
+"Yemen, UAE, Saudi Arabia, Oman",Moderately Offensive,70.425357
+"Yemen, UAE, Saudi Arabia, Oman",Most Offensive,51.026774

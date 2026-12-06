@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.nc
+# raw tweet data is not shared publicly
+data/raw/
